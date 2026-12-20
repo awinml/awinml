@@ -15,6 +15,7 @@ AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specifi
 </div>
 
 <!-- stats:start -->
+<div align="center">
 <table>
 <tr>
 <td align="center" width="33%"><h2>14</h2>Open-Source AI projects</td>
@@ -22,6 +23,7 @@ AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specifi
 <td align="center" width="33%"><h2>90K+</h2>Integration downloads on PyPI</td>
 </tr>
 </table>
+</div>
 <!-- stats:end -->
 
 

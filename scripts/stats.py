@@ -24,8 +24,8 @@ projects = set(re.findall(r'github\.com/((?:ontogr|avnlp)/[\w-]+)', text))
 assert projects, 'no projects found'
 tiles = [(len(projects), 'Open-Source AI projects'), (f'{stars // 10 * 10}+', 'GitHub stars'),
          (f'{int(total // 10_000) * 10}K+', 'Integration downloads on PyPI')]
-table = ('<table>\n<tr>\n' + ''.join(f'<td align="center" width="33%"><h2>{big}</h2>{small}</td>\n' for big, small in tiles)
-         + '</tr>\n</table>')
+table = ('<div align="center">\n<table>\n<tr>\n' + ''.join(f'<td align="center" width="33%"><h2>{big}</h2>{small}</td>\n' for big, small in tiles)
+         + '</tr>\n</table>\n</div>')
 text, n = re.subn(r'(<!-- stats:start -->\n).*?(<!-- stats:end -->)',
                   lambda m: m[1] + table + '\n' + m[2], text, flags=re.S)
 assert n == 1, 'stats markers not found'
