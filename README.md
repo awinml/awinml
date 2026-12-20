@@ -2,25 +2,6 @@
 
 # Ashwin Mathur
 
-**I build production agents, train models, and build RAG and retrieval systems.**
-
-AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specific AI
-
-</div>
-
-<!-- stats:start -->
-<table>
-<tr>
-<td align="center" width="25%"><h2>68</h2>merged upstream pull requests</td>
-<td align="center" width="25%"><h2>ICLR 2025</h2>co-author of MMTEB</td>
-<td align="center" width="25%"><h2>90K+</h2>PyPI downloads of my integrations</td>
-<td align="center" width="25%"><h2>200+</h2>GitHub stars on Agentic GraphRAG</td>
-</tr>
-</table>
-
-<p align="center">Merged pull requests: <img src="https://github.com/deepset-ai.png?size=32" width="16" height="16" align="absmiddle" alt=""> Haystack 28 · <img src="https://github.com/embeddings-benchmark.png?size=32" width="16" height="16" align="absmiddle" alt=""> MTEB 20 · <img src="https://github.com/scikit-learn.png?size=32" width="16" height="16" align="absmiddle" alt=""> scikit-learn 15 · <img src="https://github.com/huggingface.png?size=32" width="16" height="16" align="absmiddle" alt=""> Hugging Face 5</p>
-<!-- stats:end -->
-
 <div align="center">
 
 [<img src="https://ontogr.com/assets/favicon-32.png" width="16" height="16" align="absmiddle" alt=""> OntoGraph](https://ontogr.com) •
@@ -28,9 +9,26 @@ AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specifi
 [<img src="https://cdn.simpleicons.org/gmail" width="16" height="16" align="absmiddle" alt=""> Email](mailto:ashwinm400@gmail.com)
 </div>
 
-I work on AI systems for domain-specific applications in Finance, Bio-Medical, and Legal AI, spanning retrieval, agents and model training. I've contributed to Haystack, MTEB, HuggingFace, and scikit-learn, and co-authored **[MMTEB](https://arxiv.org/abs/2502.13595)**, published at ICLR 2025.
+AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specific AI
 
-### Open-Source AI
+
+</div>
+
+<!-- stats:start -->
+<table>
+<tr>
+<td align="center" width="33%"><h2>14</h2>Open-Source AI projects</td>
+<td align="center" width="33%"><h2>200+</h2>GitHub stars</td>
+<td align="center" width="33%"><h2>90K+</h2>Integration downloads on PyPI</td>
+</tr>
+</table>
+<!-- stats:end -->
+
+
+
+I work on AI systems for domain-specific applications, spanning retrieval, agents and model training. I've contributed to Haystack, MTEB, Hugging Face and scikit-learn, and co-authored **[MMTEB](https://arxiv.org/abs/2502.13595)** (ICLR 2025).
+
+### Featured Projects
 
 <table>
 <tr>
