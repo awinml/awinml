@@ -19,7 +19,7 @@ AI Engineer · Agentic RAG & Reranking · LLM Fine-Tuning & RL · Domain-Specifi
 <table>
 <tr>
 <td align="center" width="33%"><h2>14</h2>Open-Source AI projects</td>
-<td align="center" width="33%"><h2>200+</h2>GitHub stars</td>
+<td align="center" width="33%"><h2>210+</h2>GitHub stars</td>
 <td align="center" width="33%"><h2>90K+</h2>Integration downloads on PyPI</td>
 </tr>
 </table>
